@@ -1813,7 +1813,7 @@ Saudi Hospital Jeddah,Healthcare,1,https://saudihospital.com.sa,info@saudihospit
 Rouge Clinics,Healthcare,1,https://rougeclinic.com,info@rougeclinic.com,Riyadh,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
 Image Dental Center,Healthcare,1,https://image-dent.com,info@image-dent.com,Riyadh,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
 Kadina Medical Center,Healthcare,1,https://kadina.com.sa,info@kadina.com.sa,Riyadh,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
-Avenue Medical Center,Healthcare,1,https://avenue.com.sa,info@avenue.com.sa,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Avenue Medical Center,Healthcare,1,https://avenue.com.sa,info@avenue.com.sa,Riyadh,auto-refill-routine,DROP_NO_MX,Marketing Manager | cv:generic | qa-drop 2026-12-15
 Adeera Hospitality,Hospitality,1,https://www.adeera.com,careers@adeera.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:hospitality
 Le Park Concord Hotels,Hospitality,1,https://www.leparkconcord.com,info@leparkconcord.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:hospitality
 Ma'ad International Hotel Company,Hospitality,1,https://www.maad.com.sa,info@maad.com.sa,Makkah,auto-refill-routine,MX_VALID,Marketing Manager | cv:hospitality
@@ -1844,3 +1844,51 @@ NMJ Group,Conglomerate,2,https://nmj-group.qa,careers@nmj-group.qa,Doha,auto-ref
 Jasmi's,F&B,2,https://www.jasmis.com,info@jasmis.com,Manama,auto-refill-routine,MX_VALID,Brand & Social Media Manager | cv:brand | country:Bahrain
 Al Hinai Group,Conglomerate,2,https://www.alhinaigroup.com,info@alhinaigroup.com,Muscat,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic | country:Oman
 Huspy,PropTech,2,https://www.huspy.com,hi@huspy.com,Dubai,auto-refill-routine,MX_VALID,Performance Marketing Manager | cv:generic | country:UAE
+KANR for Plastic Industries,Packaging,1,https://kanr.com.sa,hr@kanr.com.sa,Sudair,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Saudi Top Plastic Factory (STP),Plastics,1,https://stp.com.sa,job@stp.com.sa,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Arabian Minerals and Chemicals Company (AMCC),Chemicals,1,https://amccksa.com,hr_relation@misaudi.com,Dammam,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Saudi Plastic Factory Co (SPF),Plastics,1,https://spf-sa.com,spf@spf-sa.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Pure Polymers Masterbatch & Compounding,Plastics,1,https://purepolymers.net,info@purepolymers.net,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Sahari Pack,Packaging,1,https://saharipack.com,info@saharipack.com,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Eastern Arteqa Plastic Product Factory,Plastics,1,https://easternarteqa.com,info@easternarteqa.com,Dammam,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Polyalwan,Plastics,1,https://polyalwan.com.sa,info@polyalwan.com.sa,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Mesmack Construction & Contracting,Contracting,1,https://mesmack.com,career@mesmack.com,Al Khobar,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Azm Kingdom Contracting Company,Contracting,1,https://azmco.com.sa,info@azmco.com.sa,Dammam,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+First Saudi Contracting Company,Contracting,1,https://firstsaudi.com,info@firstsaudi.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Al Bawaker Contracting Est.,Contracting,1,https://albawaker.com,info@albawaker.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Jamaher Contracting Company,Contracting,1,https://jamaherco.com,info@jamaherco.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Mutlaq Al-Ghwairi Contracting Company (MGC),Contracting,1,https://mgc.com.sa,Contact@mgc.com.sa,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Saudi Salco Contracting Company,Contracting,1,https://salco-sa.com,info@salco-sa.com,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Arabio,Pharmaceuticals,1,https://arabio.com,info@arabio.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Deef Pharmaceutical Industries,Pharmaceuticals,1,https://deef.com,info@deef.com,Qassim,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Al Marfa Medical,Medical Distribution,1,https://almarfa.com.sa,info@almarfa.com.sa,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+MediServ,Medical Distribution,1,https://mediserv.com.sa,info@mediserv.com.sa,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Cigalah Group,Medical Distribution,1,https://cigalah.com,hcrecruitment@cigalah.com.sa,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Fesh Fash Snack Food,Food Manufacturing,1,https://feshfash.com,info@feshfash.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+MEEM Middle East Electrical Motors Factory,Electrical Equipment Manufacturing,1,https://meem.co,info@meem.co,Dammam,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Miahona,Water Treatment,1,https://miahona.com,career@miahona.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Saudi Designers Engineering Consultants (SDEC),Engineering Consultancy,1,https://sdec.com.sa,info@sdec.com.sa,Dammam,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+PBCO (Khayal Restaurant),Restaurants,1,https://pbco.com,jobs@pbco.com,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:brand
+Golden Chicken Farms,Food Brand,1,https://www.goldenchicken.com.sa,info@goldenchicken.com.sa,Riyadh,auto-refill-routine,MX_VALID,Brand Manager | cv:brand
+Hungry Bunny,Restaurants,1,https://www.hungrybunny.com.sa,info@hungrybunny.com.sa,Dammam,auto-refill-routine,MX_VALID,Marketing Manager | cv:brand
+Fourth Milling Company (MC4),Food Manufacturing,1,https://www.mc4.com.sa,info@mc4.com.sa,Dammam,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Leen Alkhair Trading,Food Brand,1,https://leenalkhair.com,info@leenalkhair.com,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Asteri Beauty,Beauty Retail,1,https://asteribeauty.com,careers@asteribeauty.com,Riyadh,auto-refill-routine,MX_VALID,Brand Manager | cv:brand
+Palace Oud,Perfume & Oud,1,https://palaceoudco.com,contact@palaceoudco.com,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:brand
+Red Sea Film Foundation,Media & Entertainment,1,https://redseafilmfest.com,info@redseafilmfest.com,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Al-Madina Press Est.,Media,1,https://www.al-madina.com,info@al-madina.com,Jeddah,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
+Semark (Strategic Marketing & Exhibitions),Events,1,https://www.semark.com.sa,info@semark.com.sa,Riyadh,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+Event Attire,Events,1,https://www.eventattire.co,info@eventattire.co,Jeddah,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic
+BGC Arabia,Media Production,1,https://bgcarabia.com,letsconnect@bgcarabia.com,Jeddah,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
+USEFFILMS,Media Production,1,https://useffilms.com,projects@useffilms.com,Riyadh,auto-refill-routine,MX_VALID,Brand Manager | cv:generic
+UBRAND Advertising Agency,Advertising,1,https://ubrand.sa,career@ubrand.sa,Riyadh,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
+Insight Studios,Media Production,1,https://insightstudios.sa,hi@insightstudios.sa,Riyadh,auto-refill-routine,MX_VALID,Brand Manager | cv:generic
+URecten Media (Rkten United Media),Media Production,1,https://urecten.com,info@urecten.com,Jeddah,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
+OneSolute (One Marketing Solutions Est.),Media Production,1,https://onesolute.com,info@onesolute.com,Jeddah,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic
+Qatar National Convention Centre (QNCC),Hospitality,2,https://www.qncc.qa,careers@amlak.com.qa,Doha,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:hospitality | country:Qatar
+The Arbor School,Education,2,https://thearborschool.ae,recruitment@thearborschool.ae,Dubai,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic | country:UAE
+Universal American School Dubai,Education,2,https://www.uasdubai.ae,careers@uasdubai.ae,Dubai,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic | country:UAE
+Deira International School,Education,2,https://www.disdubai.ae,HR@disdubai.ae,Dubai,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic | country:UAE
+Ahalia Hospital,Healthcare,2,https://ahaliagroup.com,hrdahalia@ahaliagroup.com,Abu Dhabi,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic | country:UAE
+Applied Science University Bahrain,Education,2,https://www.asu.edu.bh,Jobs@asu.edu.bh,Manama,auto-refill-routine,MX_VALID,Marketing Manager | cv:generic | country:Bahrain
+City Clinic Group Kuwait,Healthcare,2,https://www.cityclinickwt.com,info@cityclinickwt.com,Kuwait City,auto-refill-routine,MX_VALID,Digital Marketing Manager | cv:generic | country:Kuwait
